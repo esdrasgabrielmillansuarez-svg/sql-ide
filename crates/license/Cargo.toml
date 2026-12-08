@@ -1,0 +1,6 @@
+[package]
+name = "sqlide-license"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]

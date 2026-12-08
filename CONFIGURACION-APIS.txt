@@ -1,0 +1,23 @@
+SQL IDE — CONFIGURACIÓN DE APIS Y CLAVES
+=========================================
+
+Este repositorio no incluye claves reales.
+
+1) CONEXIONES POSTGRESQL
+   Se crean desde la aplicación y se guardan en tu equipo.
+   No se versionan en el repositorio.
+
+2) CLAVE DE IA (opcional)
+   La app guarda la clave por conexión en el keyring del sistema.
+   Si prefieres no guardarla, usa una variable de entorno:
+     SQLIDE_AI_API_KEY=tu_clave
+     # o
+     OPENAI_API_KEY=tu_clave
+
+   El endpoint y el modelo se configuran desde la app.
+   No escribas claves en crates/ai ni en src-tauri.
+
+3) ARCHIVOS QUE NUNCA DEBES SUBIR
+   .env   target/   node_modules/   dist/   *.log
+
+Más detalles en README.md.

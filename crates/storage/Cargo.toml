@@ -1,0 +1,17 @@
+[package]
+name = "sqlide-storage"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+sqlide-core = { path = "../core" }
+async-trait.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+chrono = "0.4"
+tokio = { workspace = true }
+sqlx = { version = "0.8", default-features = false, features = [
+    "runtime-tokio-rustls",
+    "sqlite",
+    "chrono",
+] }
